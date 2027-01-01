@@ -1,27 +1,99 @@
-# Gift Machine — multilingual claw game
+# 🎁 Gift Machine
 
-A browser-based 3D toy claw machine built with Three.js and cannon-es.
+An interactive 3D toy claw machine game with multilingual support, age-based difficulty, educational quizzes, and a coin-based reward system.
 
-## Run locally
+## 🌟 Features
 
-Serve this folder with any static web server (ES modules require HTTP/HTTPS):
+### 🌍 Multilingual Support
+- Persian (فارسی)
+- English
+- Arabic (العربية)
+- Automatic RTL and LTR layout adjustment.
+
+### 🧸 Toys and Age Categories
+- Expanded toy collection.
+- Multiple age categories from 3 to 15 years.
+- Age-appropriate toy selection.
+
+### 🎮 Gameplay
+- Interactive 3D claw machine.
+- Age-based difficulty levels.
+- Limited attempts.
+- Win and lose conditions.
+- Retry functionality.
+
+### 🪙 Coin and Reward System
+- Educational general knowledge quizzes.
+- Age-appropriate questions.
+- Earn coins for correct answers.
+- Toy prices based on coin balance.
+- Restrictions on toy selection based on available coins.
+- Coin deduction after winning a prize.
+
+### 🧠 Educational Quiz
+- Questions categorized by age group.
+- Multiple-choice answers.
+- Rewards for correct answers.
+- Progress based on accumulated coins.
+
+## 🛠️ Technologies
+
+- JavaScript
+- HTML5
+- CSS3
+- Three.js
+- Cannon.js
+- WebGL
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
 
 ```bash
-python -m http.server 8000
+git clone <YOUR_REPOSITORY_URL>
 ```
 
-Then open `http://localhost:8000` in a modern browser. The Three.js and cannon-es modules are loaded from jsDelivr, and fonts are loaded from Google Fonts, so an internet connection is needed for the full 3D experience and typography.
+### 2. Navigate to the project directory
 
-## Included features
+```bash
+cd gift-machine
+```
 
-- Persian, English, and Arabic interface with automatic RTL/LTR layout.
-- Age selection from 3 to 15, with age-filtered toys and age-banded general-knowledge questions.
-- Five quiz questions per session; each correct answer awards 10 coins.
-- Toy selection is limited by age, play preference, and the coin balance. The selected toy's coin cost is charged only after a successful win.
-- Claw success probability and available attempts become more challenging as the selected age increases. Running out of attempts produces a loss state.
-- 23 toy choices, including building blocks, puzzles, a robot, a ball, an art kit, a memory game, a science set, and a strategy game.
-- Keyboard, pointer, touch, and auto-aim claw controls; a simplified attempt mode is provided if WebGL is unavailable.
+### 3. Install dependencies
 
-## Notes
+If the project uses npm:
 
-The coin economy and toy prices are demo game values, not a payment system. Coins are held in browser memory for the current play session and are not saved to a server or account. The toy catalog uses illustrative 3D models; it is not a live store inventory.
+```bash
+npm install
+```
+
+### 4. Run the project
+
+```bash
+npm run dev
+```
+
+If no development script is configured, use a local static server compatible with the project's structure.
+
+## 📁 Project Structure
+
+The project contains the source code, game assets, 3D models, stylesheets, and configuration files required to run the Gift Machine application.
+
+## 🎯 Project Goal
+
+The goal of Gift Machine is to combine entertainment and education through an interactive claw machine game where players answer educational questions, earn virtual coins, and use their rewards to participate in the game.
+
+## 📝 Notes
+
+- The coin balance is currently session-based.
+- No backend or user authentication is required for the current version.
+- WebGL support is recommended for the 3D experience.
+- Gameplay and visual performance may vary depending on the browser and device.
+
+## 📄 License
+
+Add your preferred license here.
+
+---
+
+**Gift Machine – Learn, Play & Win!** 🎁
